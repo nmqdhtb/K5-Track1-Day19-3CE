@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ví 3CE — Micro-prototype Chia Tiền Nhóm (A / B / C)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Thanh công cụ kiểm thử (nằm ngoài giao diện ví để facilitator điều phối & reset) -->
+  <header class="test-toolbar" aria-label="Thanh điều khiển kiểm thử">
+    <div class="toolbar-inner">
+      <div class="toolbar-brand">
+        <span class="brand-badge">Nhóm 3CE · Lab 19</span>
+        <span id="orderIndicator" class="order-indicator hidden"></span>
+      </div>
+
+      <div class="option-tabs" role="tablist" aria-label="Chọn phương án prototype">
+        <button type="button" class="option-tab" data-option="A" role="tab">Option A</button>
+        <button type="button" class="option-tab" data-option="B" role="tab">Option B</button>
+        <button type="button" class="option-tab" data-option="C" role="tab">Option C</button>
+      </div>
+
+      <div class="toolbar-actions">
+        <button type="button" id="resetBtn" class="tool-btn" title="Đưa phương án hiện tại về màn hình đầu">
+          ↺ Reset
+        </button>
+        <button type="button" id="toggleNotesBtn" class="tool-btn tool-btn-muted" aria-expanded="false">
+          📋 Ghi chú Facilitator
+        </button>
+      </div>
+    </div>
+
+    <!-- Ghi chú ẩn dành riêng cho Facilitator (đóng mặc định) -->
+    <aside id="facilitatorDrawer" class="facilitator-drawer hidden" aria-label="Ghi chú kiểm thử cho Facilitator">
+      <div class="facilitator-inner">
+        <div class="facilitator-head">
+          <strong id="noteTitle"></strong>
+          <button type="button" id="closeNotesBtn" class="icon-close" aria-label="Đóng ghi chú">✕</button>
+        </div>
+        <div class="facilitator-grid">
+          <div>
+            <span class="note-label">Kỳ vọng hành vi (We expect the tester to):</span>
+            <p id="noteExpect"></p>
+          </div>
+          <div>
+            <span class="note-label">Điểm nóng quan sát (Watch for):</span>
+            <p id="noteWatch"></p>
+          </div>
+          <div>
+            <span class="note-label warn-label">CẤM giải thích mớm lời (Do not explain):</span>
+            <p id="noteBan"></p>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </header>
+
+  <!-- Khung điện thoại chứa giao diện Ví 3CE -->
+  <main class="stage">
+    <div class="phone-shell">
+      <!-- Thanh trạng thái ví dùng chung (70% Invariants) -->
+      <div class="wallet-topbar">
+        <div class="wallet-topbar-left">
+          <button type="button" id="backBtn" class="nav-back hidden" aria-label="Quay lại">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="wallet-logo">
+            <span class="wallet-dot">₫</span>
+            <span>Ví 3CE</span>
+          </div>
+        </div>
+        <div class="step-pill" id="screenIndicator">Màn 1/3 · Biên lai</div>
+      </div>
+
+      <!-- Khung nội dung chính được render theo state -->
+      <div id="appRoot" class="wallet-body"></div>
+
+      <!-- Modal xem trước xác nhận trước khi gửi (dùng chung A/B/C) -->
+      <div id="previewModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+        <div class="modal-sheet">
+          <div class="modal-header">
+            <h3 id="previewTitle">Xem trước yêu cầu thanh toán</h3>
+            <button type="button" id="closePreviewBtn" class="icon-close" aria-label="Đóng xem trước">✕</button>
+          </div>
+          <div id="previewBody" class="modal-body"></div>
+          <div class="modal-footer">
+            <button type="button" id="cancelPreviewBtn" class="btn btn-secondary">Quay lại sửa</button>
+            <button type="button" id="confirmSendBtn" class="btn btn-primary">Xác nhận gửi</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
