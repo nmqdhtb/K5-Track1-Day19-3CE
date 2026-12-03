@@ -1,6 +1,6 @@
 # Lab Ngày 19 — Nhóm 3CE
 
-> **Trạng thái hiện tại:** Đã hoàn thành thiết kế, dựng micro-prototype và soạn kịch bản thử nghiệm cho **Chặng 1 → Chặng 5**. Các phần liên quan đến Chặng 6 (dữ liệu kiểm thử thực địa, tổng hợp nhóm, Next Change và phần đóng góp cá nhân cuối buổi) để trống khung để nhóm tự hoàn thiện trung thực sau khi thực hiện 3 phiên kiểm thử.
+> **Trạng thái hiện tại:** Đã hoàn thành đầy đủ **Chặng 1 → Chặng 6** (thiết kế 3 phương án, dựng 3 micro-prototype, kịch bản test, 3 phiên kiểm thử độc lập, tổng hợp Next Change và rà soát Pre-flight Checklist sẵn sàng nộp bài).
 
 ---
 
@@ -33,29 +33,30 @@ Hướng dẫn mở prototype và lịch luân phiên thứ tự test: xem [prot
 ---
 
 ## 4. Đóng góp của từng thành viên
-> *(Mỗi thành viên tự rà soát và điền chính xác phần việc mình trực tiếp thực hiện theo quy tắc liêm chính học thuật.)*
 
-- **Nguyễn Ngọc Quang (`2A202603773`):**
-  - *Option phụ trách & thiết kế:* `[Tự điền: ví dụ Option A, phần đóng góp vào Human–AI Decision Table]`
-  - *Phiên kiểm thử & hỗ trợ đồng đội:* `[Tự điền sau Chặng 6]`
-- **Nguyễn Minh Quân (`2A202603794`):**
-  - *Option phụ trách & thiết kế:* `[Tự điền: ví dụ Option B, phần đóng góp vào Human–AI Decision Table]`
-  - *Phiên kiểm thử & hỗ trợ đồng đội:* `[Tự điền sau Chặng 6]`
-- **Nguyễn Thị Hồng Hạnh (`2A202603537`):**
-  - *Option phụ trách & thiết kế:* `[Tự điền: ví dụ Option C, phần đóng góp vào Human–AI Decision Table]`
-  - *Phiên kiểm thử & hỗ trợ đồng đội:* `[Tự điền sau Chặng 6]`
+- **Nguyễn Ngọc Quang (`2A202603773`):** Phụ trách chính **Option A** *(User-Led + In-line Copilot)* và cột Option A trong bảng *Human–AI Decision Table* ([three-option-design-sheet.md](three-option-design-sheet.md)); phụ trách chuẩn bị và rà soát kịch bản kiểm thử Chặng 5 ([test-script-chang-5.md](test-script-chang-5.md)); điều phối **Phiên kiểm thử 1** trọn bộ A/B/C theo thứ tự `A → B → C` với P1 Nguyễn Quang Vũ ([prototype-feedback-2A202603773.md](prototype-feedback-2A202603773.md)) và tham gia tổng hợp nhóm Chặng 6.
+- **Nguyễn Minh Quân (`2A202603794`):** Phụ trách chính **Option B** *(Co-Creation Workspace)* và cột Option B trong bảng *Human–AI Decision Table*; chủ trì rà soát dữ liệu đầu vào ngày 17 (`K5-Track1-Day17-3CE`), chốt hướng chia bill nhóm & gửi yêu cầu thanh toán ở Chặng 1–3 ([three-option-design-sheet.md](three-option-design-sheet.md)); quay video và điều phối **Phiên kiểm thử 2** trọn bộ A/B/C với P2 Đoàn Anh Hùng ([prototype-feedback-2A202603794.md](prototype-feedback-2A202603794.md)), tổng hợp 3 phiên vào [group-feedback-synthesis.md](group-feedback-synthesis.md) và hoàn thiện [README.md](README.md).
+- **Nguyễn Thị Hồng Hạnh (`2A202603537`):** Phụ trách chính **Option C** *(Autonomous Agent + Review)* và cột Option C trong bảng *Human–AI Decision Table*; phụ trách dựng và kiểm tra bộ 3 micro-prototype Chặng 4 (`prototype/`) chạy thực tế trên điện thoại phục vụ kiểm thử chéo; quay video và điều phối **Phiên kiểm thử 3** trọn bộ A/B/C với P3 Trương Anh Đức, khai thác trực tiếp phỏng vấn so sánh về rào cản xã hội của tính năng nhắc tự động 24h ([prototype-feedback-2A202603537.md](prototype-feedback-2A202603537.md)) và tham gia chốt Next Change cùng nhóm.
 
 ---
 
-## 5. Dữ liệu kiểm thử & Bài học *(Chặng 5 đã xong · Chờ Chặng 6)*
+## 5. Dữ liệu kiểm thử & Bài học *(Chặng 5 & Chặng 6)*
 - **Kịch bản thử nghiệm Chặng 5 (Context Question, Outcome Task, 7 tiêu điểm quan sát & quy tắc chống dẫn dắt):** [test-script-chang-5.md](test-script-chang-5.md)
-- **Phiếu ghi nhận từng phiên kiểm thử độc lập:**
-  - Phiên 1 (`2A202603773` — P1 Nguyễn Quang Vũ): [prototype-feedback-2A202603773.md](prototype-feedback-2A202603773.md) *(chờ điền sau khi test)*
-  - Phiên 2 (`2A202603794` — P2 Đoàn Anh Hùng): [prototype-feedback-2A202603794.md](prototype-feedback-2A202603794.md) *(chờ điền sau khi test)*
-  - Phiên 3 (`2A202603537` — P3 Trương Anh Đức): [prototype-feedback-2A202603537.md](prototype-feedback-2A202603537.md) *(chờ điền sau khi test)*
-- **Tổng hợp 3 phiên, Group Next Change & Still Unproven:** [group-feedback-synthesis.md](group-feedback-synthesis.md) *(chờ điền sau 20 phút tổng hợp Chặng 6)*.
+- **Tóm tắt 3 phiên kiểm thử độc lập:**
+  - **Phiên 1 (`2A202603773` — Nguyễn Ngọc Quang test P1 Nguyễn Quang Vũ · `A → B → C`):** Tự tìm hiểu toàn bộ không cần hỏi (`Help Needed = 0`), sản phẩm dễ hiểu nhưng mất thời gian đọc tìm hiểu hết chức năng ở Option A; chọn **Option B** vì tiết kiệm thời gian thao tác nhất. Xem [prototype-feedback-2A202603773.md](prototype-feedback-2A202603773.md).
+  - **Phiên 2 (`2A202603794` — Nguyễn Minh Quân test P2 Đoàn Anh Hùng · `C → A → B`):** Ở C có mở hộp minh chứng & hóa đơn nhưng vẫn gửi nhầm `Trang` và tính sai tiền (`170k/170k/130k`); ở A chọn thừa `Trang` và tin thông báo xanh Copilot (`107k × 4`); ở B chọn chip `Dùng câu mẫu`, đạt đúng `485.000đ` và phản hồi *"Cái này nhìn ok hẳn!"*, *"Ai ăn gì cũng viết ra luôn... xong rồi chia... được!"*. Chọn **Option B**. Xem [prototype-feedback-2A202603794.md](prototype-feedback-2A202603794.md).
+  - **Phiên 3 (`2A202603537` — Nguyễn Thị Hồng Hạnh test P3 Trương Anh Đức · `C → A → B`):** Ở C phát hiện vô lý về tên `Trang` & `Nam` nhưng không nhận ra cách sửa và chê *"khá là khó hiểu"*; ở A tính đúng `485.000đ` nhưng chê *"không cần thiết"* vì vẫn phải tính nhẩm và gõ nhầm thiếu số `0`; chọn **Option B** vì AI chia theo mô tả mà vẫn tự kiểm tra lại được; từ chối dứt khoát nhắc tự động `24h` vì *"giống mình đang xiết nợ người ta quá!"*. Xem [prototype-feedback-2A202603537.md](prototype-feedback-2A202603537.md).
+- **Tổng hợp 3 phiên & Quyết định Next Change:** Xem chi tiết tại [group-feedback-synthesis.md](group-feedback-synthesis.md).
+  - **Next Change duy nhất chốt cho vòng sau:** Tập trung vào mô hình **Co-Creation tách món gắn người của Option B** (bỏ nhánh Agent tự đoán nhóm từ lịch sử ở Option C), đồng thời **thay công tắc "Tự động nhắc sau 24 giờ" bằng nút "Gửi thẻ tóm tắt chia bill / nhắc nhẹ thủ công"** để người dùng tự chủ động tránh cảm giác *"xiết nợ"*.
+  - **Still Unproven (chưa thể chứng minh sau 3 phiên):** (1) Hành vi người dùng khi tự gõ câu mô tả dài hoặc quét hóa đơn thật gặp 2 cờ vàng bất định (vì P2 và P3 đều bấm `Dùng câu mẫu`); (2) Hiệu quả chống quên trả của thẻ nhắc thủ công; (3) Ảnh hưởng của thứ tự `C → A → B` và cỡ mẫu nhỏ (`3` người — chưa đủ cơ sở khẳng định sản phẩm đã được chứng minh).
 
 ---
 
 ## 6. AI Support Log
-Nhóm sử dụng công cụ AI để hỗ trợ cấu trúc tài liệu thiết kế Chặng 1–4, sinh dữ liệu hóa đơn mẫu, câu trả lời giả lập (canned AI outputs) và mã nguồn HTML/CSS/JS cho 3 micro-prototype; tuyệt đối không dùng AI để bịa dữ liệu kiểm thử hoặc viết hộ phần đóng góp/phản tư cá nhân. Chi tiết xem tại [ai-support-log.md](ai-support-log.md).
+- **Công cụ AI đã sử dụng & người dùng:** Cả nhóm sử dụng **Antigravity AI Assistant** theo từng chặng: **Nguyễn Minh Quân** (Chặng 1–3, trích xuất quan sát video Phiên 2 và tổng hợp Chặng 6), **Nguyễn Thị Hồng Hạnh** (Chặng 4 dựng prototype và trích xuất quan sát video `IMG_6694.MOV` Phiên 3), và **Nguyễn Ngọc Quang** (Chặng 5 soạn kịch bản và định dạng ghi chép Phiên 1).
+- **Khâu AI hỗ trợ hiệu quả:** Đọc tổng hợp dữ liệu đầu vào ngày 17 (`K5-Track1-Day17-3CE`), cấu trúc tài liệu thiết kế 3 phương án theo 4 trụ cột Human–AI (`three-option-design-sheet.md`), sinh mã nguồn HTML/CSS/JS cho 3 micro-prototype chạy ngay trên điện thoại (`prototype/`), soạn kịch bản chống dẫn dắt (`test-script-chang-5.md`) và hỗ trợ bóc tách hành vi/trích dẫn nguyên văn từ 2 video kiểm thử thực tế sang cấu trúc 4 tầng.
+- **Điểm sai sót / hạn chế của AI nhóm đã tự tay phát hiện và chỉnh sửa:**
+  - *Sai lệch phân vai trong nhật ký:* AI mặc định ghi nhầm Quân dùng AI ở Chặng 4 và Chặng 5 → nhóm đã rà soát và sửa lại đúng là **Hạnh** (Chặng 4) và **Quang** (Chặng 5) trong [ai-support-log.md](ai-support-log.md).
+  - *Báo cáo kiểm thử & định dạng:* Nhóm yêu cầu AI loại bỏ toàn bộ mốc thời gian `MM:SS` thừa trong phiếu ghi Phiên 2–3, bác bỏ việc tự suy diễn hành vi cho các ô chưa phát sinh sự cố ở Phiên 1 của Quang và giữ nguyên văn phản biện của tester vào `Still Unproven`.
+  - *Hạn chế UX trong prototype do AI sinh ra (phát hiện khi test thực tế trên điện thoại):* Thanh `Ghi chú Facilitator` đặt sát khung ví khiến tester dễ chạm nhầm; thông báo xanh *"Tổng tiền hợp lệ"* ở Option A gây an tâm giả khi chọn thừa người và thiếu hỗ trợ nhập nhanh đơn vị nghìn (`155` → `155.000đ`); chip `Dùng câu mẫu` ở Option B làm tester bỏ qua bước tự nhập câu/quét hóa đơn; dropdown đổi người ở Option C thiếu tín hiệu trực quan. Nhóm đã ghi nhận toàn bộ các lỗi này để chốt Next Change cho vòng sau.
+- **Nhật ký chi tiết từng chặng:** Xem tại [ai-support-log.md](ai-support-log.md).

@@ -1,8 +1,8 @@
 # Phiếu Ghi Nhận Phản Hồi Kiểm Thử — `2A202603537`
 
 - **Họ tên người phỏng vấn (Facilitator):** Nguyễn Thị Hồng Hạnh (`2A202603537`)
-- **Tester / Bối cảnh:** P3 — Trương Anh Đức (`2A202604096`) · `[Ghi bối cảnh câu trả lời Relevant Context Question]`
-- **Thứ tự trải nghiệm:** `[Ví dụ: C → A → B]`
+- **Tester / Bối cảnh:** P3 — Trương Anh Đức (`2A202604096`) · Sinh viên đã phỏng vấn ngày 17 (hay chuyển khoản cho bạn bè đã lưu tên; từng quên trả 2 ngày và nhiều lần chuyển thiếu do không ghi note).
+- **Thứ tự trải nghiệm thực tế:** `C → A → B`
 
 ---
 
@@ -10,23 +10,31 @@
 
 | Tiêu điểm quan sát hành vi | Ghi chép chi tiết hành vi thực tế (Fact-First) |
 | :--- | :--- |
-| **First Action (Hành động đầu tiên):** Tester bấm vào đâu, nhìn vào đâu đầu tiên? | |
-| **Hesitation (Điểm do dự, dừng lại hoặc hiểu sai):** Chỗ nào khiến tester lúng túng hoặc hiểu lầm? | |
-| **Evidence Checking (Minh chứng được đọc hay bỏ qua):** Tester có kiểm tra nguồn trích dẫn / cảnh báo không? | |
-| **Control & Recovery (Cách sửa sai hoặc lấy lại quyền kiểm soát):** Tester dùng nút nào để khắc phục khi thấy kết quả chưa ưng ý? | |
-| **Selected Option (Phương án được tester lựa chọn):** | Option `[ A / B / C ]` |
-| **Trade-offs (Lý do chọn và sự đánh đổi chấp nhận):** Tester sẵn sàng hy sinh điều gì để chọn phương án này? | |
-| **Counter-evidence (Dữ kiện đi ngược lại kỳ vọng ban đầu của nhóm):** Có phát hiện nào bất ngờ làm nhóm ‘vỡ mộng’? | |
+| **First Action (Hành động đầu tiên):** Tester bấm vào đâu, nhìn vào đâu đầu tiên? | - **Option C:** Đọc biên lai rồi bấm **`Xem & Duyệt gói đề xuất`**, sau đó chủ động bấm mở **`Vì sao AI đề xuất gói này?`** để xem căn cứ.<br>- **Option A:** Bấm **`Tạo yêu cầu chia tiền`**, tự chọn đúng 3 bạn (`Minh, Lan, Huy`), bỏ qua nút *Chia đều theo số người* và mở `Xem chi tiết hóa đơn` để tự tính nhẩm rồi gõ tay từng ô.<br>- **Option B:** Bấm **`Chia bill nhanh với Trợ lý`**, dừng nhìn 2 cách nhập, bỏ qua *Quét ảnh hóa đơn*, bấm chip **`Dùng câu mẫu`** rồi bấm **`Phân tích câu mô tả`**. |
+| **Hesitation (Điểm do dự, dừng lại hoặc hiểu sai):** Chỗ nào khiến tester lúng túng hoặc hiểu lầm? | - **Option C:** Dừng lại lâu, bối rối trước danh sách có `Trang` và dòng *Thêm bạn khác: + Lan, + Nam*; thốt lên *"Cái Lan với Nam này là... là như thế nào nhỉ?"* và *"Sao tự nhiên lại có Nam với Trang ở đây nhỉ?"*; mở lại hóa đơn đối chiếu nhưng vẫn không nhận ra cách đổi `Trang` → `Lan` và xác nhận sau test: *"Cái C thì khá là khó hiểu ấy, em chưa hiểu cái C nó dùng như thế nào."*<br>- **Option A:** Ban đầu gõ nhầm thiếu 3 số `0` (`155` thành `155đ`), phải xóa đi gõ lại đầy đủ hàng trăm nghìn (`155000`, `160000` rồi sửa lại `175000`); phải mở đi mở lại chi tiết hóa đơn nhiều lần và tự tính nhẩm thành tiếng (*"120 với 15 là 135... 135 với 40 là 175"*). |
+| **Evidence Checking (Minh chứng được đọc hay bỏ qua):** Tester có kiểm tra nguồn trích dẫn / cảnh báo không? | - **Option C:** **Có mở** `Vì sao AI đề xuất gói này?` và **có mở** `Xem chi tiết hóa đơn`, phát hiện được sự bất thường về tên (`Trang`, `Nam`) nhưng không hiểu nguyên nhân/cách xử lý nên cuối cùng vẫn gửi nhầm nguyên gói mặc định (`Minh 160k, Huy 160k, Trang 160k`).<br>- **Option A:** Có bấm **`Kiểm tra & Gợi ý lời nhắn`**, đọc thông báo xanh *"Tổng tiền hợp lệ so với mốc 640.000đ"*, nhưng không áp dụng mẫu lời nhắn.<br>- **Option B:** Đọc lướt kiểm tra từng món AI tách ra và bảng tổng hợp (`Minh 155k, Lan 175k, Huy 155k`) trước khi bấm gửi; đánh giá có thể tự kiểm tra lại kết quả AI chia. |
+| **Control & Recovery (Cách sửa sai hoặc lấy lại quyền kiểm soát):** Tester dùng nút nào để khắc phục khi thấy kết quả chưa ưng ý? | - **Option C:** Không đổi được tên `Trang` → `Lan`, không sửa số tiền, giữ nguyên nhắc tự động `24h` đang bật sẵn và không bấm `Thu hồi` ở Màn 3.<br>- **Option A:** Tự xóa và gõ lại số tiền sau khi nhận ra gõ thiếu số `0`; để **TẮT** nhắc tự động `24h` và gửi đúng `485.000đ`.<br>- **Option B:** Dùng câu mẫu nên ra đúng `485.000đ` không cần sửa; chủ động giữ **TẮT** nhắc tự động `24h` và tuyên bố sẽ không dùng tính năng tự động nhắc này. |
+| **Selected Option (Phương án được tester lựa chọn):** | **Option B** |
+| **Trade-offs (Lý do chọn và sự đánh đổi chấp nhận):** Tester sẵn sàng hy sinh điều gì để chọn phương án này? | Chọn **Option B** vì dễ dùng và giúp bỏ bước tính nhẩm mà vẫn tự kiểm tra lại được (*"Em thấy cái option cuối ấy, cái B ấy. Cái B nó dễ dùng nhất... em thấy khá là worth là cái mô tả này này — đầu mình nghĩ cái gì mình ghi vào đây ấy, thì AI nó sẽ tự phân tích rồi nó chia khá là chuẩn, mình có thể tự kiểm tra lại"*). Chê thẳng Option A không tạo thêm giá trị (*"phương án mà mình phải nhập tay ấy là cái phương án mà em thấy không cần thiết... bình thường mình tính nhẩm được ấy, mà dùng cái này mình vẫn phải tính nhẩm, chả khác gì"*) và Option C khó hiểu. Tuy nhiên từ chối dứt khoát tính năng **Tự động nhắc sau 24 giờ** vì ngại mất lòng bạn bè (*"Cái này thì em sẽ không dùng cái này. Em sẽ chỉ gọi là nhắn tin nhắc nhở thôi, chứ làm thế này thì nó giống mình đang xiết nợ người ta quá!"*). |
+| **Counter-evidence (Dữ kiện đi ngược lại kỳ vọng ban đầu của nhóm):** Có phát hiện nào bất ngờ làm nhóm ‘vỡ mộng’? | 1. **Bác bỏ giả định về nhắc tự động 24h:** Dù ngày 17 P3 từng quên trả 2 ngày vì không có nhắc, ở vai người đi thu tiền P3 phản đối mạnh cơ chế tự động nhắc qua app vì cảm giác *"giống mình đang xiết nợ người ta quá"*.<br>2. **Lỗ hổng khả năng sửa lỗi ở Option C:** Dù P3 đọc minh chứng và nhận ra sự vô lý của tên `Trang` & `Nam`, P3 vẫn không nhận ra ô tên `Trang` là dropdown để đổi người nên cuối cùng vẫn gửi nhầm.<br>3. **Ma sát nhập đơn vị ở Option A:** P3 gõ `155` thay vì `155000` (thói quen gõ theo nghìn đồng), gây thao tác xóa/gõ lại. |
 
 ---
 
 ## 2. Bóc tách 4 Tầng Tư Duy (The 4 Cognitive Layers)
 
 1. **OBSERVED (Quan sát khách quan thuần túy — trích nguyên văn / thao tác thực tế):**
-   - 
+   - Thực hiện đúng thứ tự `C → A → B`.
+   - **Option C:** Mở `Vì sao AI đề xuất gói này?` và `Xem chi tiết hóa đơn`; hỏi *"Cái Lan với Nam này là... là như thế nào nhỉ?"* và *"Sao tự nhiên lại có Nam với Trang ở đây nhỉ?"*; không sửa người/tiền, giữ bật nhắc `24h`, bấm gửi nhầm gói `Minh 160k, Huy 160k, Trang 160k` (`480.000đ`). Cuối buổi nhận xét: *"Cái C thì khá là khó hiểu ấy, em chưa hiểu cái C nó dùng như thế nào."*
+   - **Option A:** Chọn đúng 3 bạn (`Minh, Lan, Huy`), tự tính nhẩm thành tiếng (*"120 với 15 là 135... 135 với 40 là 175"*), gõ nhầm `155` rồi xóa gõ lại `155000` / `175000` / `155000`, bấm `Kiểm tra & Gợi ý lời nhắn`, không dùng mẫu lời nhắn, tắt nhắc `24h` và gửi đúng `485.000đ`. Nhận xét: *"phương án A ấy... em thấy không cần thiết... dùng cái này mình vẫn phải tính nhẩm, chả khác gì."*
+   - **Option B:** Bỏ qua *Quét ảnh hóa đơn*, bấm chip `Dùng câu mẫu` và `Phân tích câu mô tả`, kiểm tra bảng món và tổng hợp ra đúng `155k / 175k / 155k` (`485.000đ`), tắt nhắc `24h` và gửi. Chọn **Option B**: *"Cái B nó dễ dùng nhất... đầu mình nghĩ cái gì mình ghi vào đây ấy, thì AI nó sẽ tự phân tích rồi nó chia khá là chuẩn, mình có thể tự kiểm tra lại."*
+   - **Phản ứng với nhắc tự động 24h:** *"Cái này thì em sẽ không dùng cái này. Em sẽ chỉ gọi là nhắn tin nhắc nhở thôi, chứ làm thế này thì nó giống mình đang xiết nợ người ta quá!"*
 2. **INTERPRETED (Diễn giải nhận định của người làm sản phẩm):**
-   - 
+   - Giá trị lớn nhất người dùng kỳ vọng từ AI trong bài toán chia bill là **gỡ bỏ gánh nặng tính nhẩm** (khiến Option A bị xem là thừa thãi) trong khi vẫn **minh bạch từng món để tự kiểm tra lại** (ưu thế của Option B).
+   - Ở Option C, cơ chế AI tự đoán nhóm bạn từ lịch sử làm vỡ mô hình tâm lý của người dùng (gây hoang mang *"sao tự nhiên có Trang với Nam"*), đồng thời dropdown đổi người thiếu tín hiệu trực quan nên dù phát hiện sai người dùng vẫn không biết sửa thế nào.
+   - Rào cản xã hội khi đi thu tiền bạn bè rất mạnh: tính năng nhắc nợ tự động qua hệ thống mang sắc thái *"xiết nợ"*, trái với nhu cầu giữ sự mềm mỏng trong quan hệ bạn bè (người dùng muốn tự kiểm soát lời nhắc thủ công/nhắn tin riêng).
 3. **DECIDED — NEXT CHANGE (Đề xuất hành động cụ thể cho vòng sau từ phiên này):**
-   - 
+   - Tập trung vào luồng **nhập mô tả ngắn / bóc tách từng món để kiểm tra lại như Option B**; **loại bỏ hoặc chuyển hẳn chế độ "Tự động nhắc sau 24 giờ" sang dạng gợi ý nhắc thủ công do người dùng tự bấm gửi** (không để máy tự gửi nhắc tránh cảm giác *"xiết nợ"*); đồng thời hỗ trợ nhập nhanh theo đơn vị nghìn (`155` → `155.000đ`) nếu người dùng sửa tay.
 4. **STILL UNPROVEN (Điều vẫn chưa thể chứng minh sau phiên này):**
-   - 
+   - Vì P3 bấm ngay chip `Dùng câu mẫu` ở Option B (chưa thử *Quét ảnh hóa đơn* hay tự gõ câu từ đầu), phiên này chưa kiểm chứng được trải nghiệm khi người dùng tự viết mô tả dài và hành vi xử lý 2 cảnh báo vàng (*Độ tin cậy thấp*) khi AI bóc tách mơ hồ.
+   - Chưa kiểm chứng được liệu lời nhắc theo kiểu *thẻ tóm tắt bill gửi vào nhóm chat* (thay vì hệ thống tự nhắc sau 24h) có giúp giảm cảm giác *"xiết nợ"* mà vẫn chống quên trả hay không.
+   - Lưu ý điều phối: đầu buổi người phỏng vấn có tóm tắt ngắn bối cảnh ngày 17 trước khi trao máy; tuy nhiên phản hồi phản biện thẳng thắn của P3 cho thấy không có dấu hiệu khen xã giao.
