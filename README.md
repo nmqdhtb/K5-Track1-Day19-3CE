@@ -1,6 +1,6 @@
 # Lab Ngày 19 — Nhóm 3CE
 
-> **Trạng thái hiện tại:** Đã hoàn thành thiết kế và dựng micro-prototype cho **Chặng 1 → Chặng 4**. Các phần liên quan đến Chặng 5–6 (dữ liệu kiểm thử thực địa, tổng hợp nhóm, Next Change và phần đóng góp cá nhân cuối buổi) để trống khung để nhóm tự hoàn thiện trung thực sau khi thực hiện 3 phiên kiểm thử.
+> **Trạng thái hiện tại:** Đã hoàn thành thiết kế, dựng micro-prototype và soạn kịch bản thử nghiệm cho **Chặng 1 → Chặng 5**. Các phần liên quan đến Chặng 6 (dữ liệu kiểm thử thực địa, tổng hợp nhóm, Next Change và phần đóng góp cá nhân cuối buổi) để trống khung để nhóm tự hoàn thiện trung thực sau khi thực hiện 3 phiên kiểm thử.
 
 ---
 
@@ -47,7 +47,8 @@ Hướng dẫn mở prototype và lịch luân phiên thứ tự test: xem [prot
 
 ---
 
-## 5. Dữ liệu kiểm thử & Bài học *(Hoàn thiện sau Chặng 5 & Chặng 6)*
+## 5. Dữ liệu kiểm thử & Bài học *(Chặng 5 đã xong · Chờ Chặng 6)*
+- **Kịch bản thử nghiệm Chặng 5 (Context Question, Outcome Task, 7 tiêu điểm quan sát & quy tắc chống dẫn dắt):** [test-script-chang-5.md](test-script-chang-5.md)
 - **Phiếu ghi nhận từng phiên kiểm thử độc lập:**
   - Phiên 1 (`2A202603773` — P1 Nguyễn Quang Vũ): [prototype-feedback-2A202603773.md](prototype-feedback-2A202603773.md) *(chờ điền sau khi test)*
   - Phiên 2 (`2A202603794` — P2 Đoàn Anh Hùng): [prototype-feedback-2A202603794.md](prototype-feedback-2A202603794.md) *(chờ điền sau khi test)*
