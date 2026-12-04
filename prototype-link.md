@@ -9,11 +9,11 @@ Bộ 3 micro-prototype A / B / C được xây dựng dưới dạng **HTML/CSS/
   cd prototype && python3 -m http.server 8080
   ```
   Sau đó truy cập `http://localhost:8080`
-- **Link public sau khi đẩy lên GitHub Pages *(nhóm cập nhật sau khi push repo)*:**
-  - Bộ đầy đủ: `https://<ten-github>.github.io/K5-Track1-Day19-3CE/prototype/`
-  - Mở thẳng **Option A**: `prototype/index.html?option=A`
-  - Mở thẳng **Option B**: `prototype/index.html?option=B`
-  - Mở thẳng **Option C**: `prototype/index.html?option=C`
+- **Link public qua GitHub Pages:**
+  - Bộ đầy đủ: https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/
+  - Mở thẳng **Option A**: https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/?option=A
+  - Mở thẳng **Option B**: https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/?option=B
+  - Mở thẳng **Option C**: https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/?option=C
 
 ---
 

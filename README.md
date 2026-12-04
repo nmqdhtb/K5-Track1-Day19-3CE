@@ -24,9 +24,9 @@ Cả 3 phương án đều giải quyết cùng **1 bối cảnh bất biến (7
 
 | Phương án | Mức tự trị | Cơ chế cốt lõi | Đường dẫn trải nghiệm |
 | :--- | :--- | :--- | :--- |
-| **Option A** | Thấp *(User-Led + In-line Copilot)* | Người dùng tự chọn bạn bè và tự nhập tiền từng người kiểu Cash App; AI chỉ kiểm tra lệch tổng `640.000đ` và gợi ý lời nhắn khi được bấm gọi. | [prototype/index.html?option=A](prototype/index.html?option=A) |
-| **Option B** | Trung bình *(Co-Creation Workspace)* | Người dùng quét hóa đơn mẫu hoặc gõ 1 câu mô tả → AI tách món kèm trích dẫn dòng hóa đơn và gắn cờ vàng các mục chưa rõ ai dùng để người chỉnh sửa trước khi gửi. | [prototype/index.html?option=B](prototype/index.html?option=B) |
-| **Option C** | Cao *(Autonomous Agent + Review)* | Ví tự phát hiện giao dịch `640.000đ`, tự suy đoán nhóm bạn từ 3 lần ăn gần nhất, chia đều tạm `160k`/người và cài sẵn lịch nhắc 24h để người dùng rà soát, sửa lỗi rồi duyệt gửi. | [prototype/index.html?option=C](prototype/index.html?option=C) |
+| **Option A** | Thấp *(User-Led + In-line Copilot)* | Người dùng tự chọn bạn bè và tự nhập tiền từng người kiểu Cash App; AI chỉ kiểm tra lệch tổng `640.000đ` và gợi ý lời nhắn khi được bấm gọi. | [Mở Option A](https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/?option=A) *(mã nguồn: [prototype/index.html](prototype/index.html))* |
+| **Option B** | Trung bình *(Co-Creation Workspace)* | Người dùng quét hóa đơn mẫu hoặc gõ 1 câu mô tả → AI tách món kèm trích dẫn dòng hóa đơn và gắn cờ vàng các mục chưa rõ ai dùng để người chỉnh sửa trước khi gửi. | [Mở Option B](https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/?option=B) *(mã nguồn: [prototype/index.html](prototype/index.html))* |
+| **Option C** | Cao *(Autonomous Agent + Review)* | Ví tự phát hiện giao dịch `640.000đ`, tự suy đoán nhóm bạn từ 3 lần ăn gần nhất, chia đều tạm `160k`/người và cài sẵn lịch nhắc 24h để người dùng rà soát, sửa lỗi rồi duyệt gửi. | [Mở Option C](https://nmqdhtb.github.io/K5-Track1-Day19-3CE/prototype/?option=C) *(mã nguồn: [prototype/index.html](prototype/index.html))* |
 
 Hướng dẫn mở prototype và lịch luân phiên thứ tự test: xem [prototype-link.md](prototype-link.md).
 
@@ -54,7 +54,7 @@ Hướng dẫn mở prototype và lịch luân phiên thứ tự test: xem [prot
 ---
 
 ## 6. AI Support Log
-- **Công cụ AI đã sử dụng & người dùng:** Cả nhóm sử dụng **Antigravity AI Assistant** theo từng chặng: **Nguyễn Minh Quân** (Chặng 1–3, trích xuất quan sát video Phiên 2 và tổng hợp Chặng 6), **Nguyễn Thị Hồng Hạnh** (Chặng 4 dựng prototype và trích xuất quan sát video `IMG_6694.MOV` Phiên 3), và **Nguyễn Ngọc Quang** (Chặng 5 soạn kịch bản và định dạng ghi chép Phiên 1).
+- **Công cụ AI đã sử dụng & người dùng:** Nhóm sử dụng **Antigravity** và **Claude** theo từng chặng: **Nguyễn Minh Quân** dùng **Antigravity** (Chặng 1–3, trích xuất quan sát video Phiên 2 và tổng hợp Chặng 6); **Nguyễn Thị Hồng Hạnh** dùng **Claude** (Chặng 4 dựng prototype và trích xuất quan sát video `IMG_6694.MOV` Phiên 3); **Nguyễn Ngọc Quang** dùng **Claude** (Chặng 5 soạn kịch bản và định dạng ghi chép Phiên 1).
 - **Khâu AI hỗ trợ hiệu quả:** Đọc tổng hợp dữ liệu đầu vào ngày 17 (`K5-Track1-Day17-3CE`), cấu trúc tài liệu thiết kế 3 phương án theo 4 trụ cột Human–AI (`three-option-design-sheet.md`), sinh mã nguồn HTML/CSS/JS cho 3 micro-prototype chạy ngay trên điện thoại (`prototype/`), soạn kịch bản chống dẫn dắt (`test-script-chang-5.md`) và hỗ trợ bóc tách hành vi/trích dẫn nguyên văn từ 2 video kiểm thử thực tế sang cấu trúc 4 tầng.
 - **Điểm sai sót / hạn chế của AI nhóm đã tự tay phát hiện và chỉnh sửa:**
   - *Sai lệch phân vai trong nhật ký:* AI mặc định ghi nhầm Quân dùng AI ở Chặng 4 và Chặng 5 → nhóm đã rà soát và sửa lại đúng là **Hạnh** (Chặng 4) và **Quang** (Chặng 5) trong [ai-support-log.md](ai-support-log.md).

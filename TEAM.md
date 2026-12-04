@@ -1,6 +1,6 @@
 # Nhóm 3CE — Lab Ngày 19
 
-| Thành viên | Mã học viên | Option phụ trách chính *(dự kiến)* | Tester Chặng 6 *(kế thừa từ ngày 17)* |
+| Thành viên | Mã học viên | Option phụ trách chính | Tester Chặng 6 *(kế thừa từ ngày 17)* |
 | :--- | :--- | :--- | :--- |
 | Nguyễn Ngọc Quang | `2A202603773` | Option A — Tự trị thấp *(User-Led + In-line Copilot)* | P1 — Nguyễn Quang Vũ (`2A202603407`) |
 | Nguyễn Minh Quân | `2A202603794` | Option B — Tự trị trung bình *(Co-Creation Workspace)* | P2 — Đoàn Anh Hùng (`2A202603880`) |
